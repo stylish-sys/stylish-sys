@@ -1,0 +1,73 @@
+{
+  "username": "stylish-sys",
+  "headerName": "STYLISH-SYS",
+  "role": "Head of Engineering building payment and commerce platforms",
+  "tagline": "Backend / Payments / Infra / AI Native",
+  "location": "",
+  "branch": "master",
+  "accent": "#FF5B1F",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": { "x": 0.17, "y": 0.02, "size": 0.66 },
+    "background": "auto"
+  },
+  "about": [
+    { "message": "shipping a multi-tenant payment platform SaaS, from design to ops", "date": "today" },
+    { "message": "orchestrating multi-agent workflows with Claude Code", "date": "this week" },
+    { "message": "running dozens of services on a single VPS with Docker and Cloudflare", "date": "ongoing" },
+    { "message": "released claude-monitor, a live dashboard for parallel Claude Code agents", "date": "Feb 2026" },
+    { "message": "init: backend engineer, payments and commerce", "date": "2019" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Spring", "icon": "spring" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Astro", "icon": "astro" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Python", "icon": "python" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Nginx", "icon": "nginx" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "AWS", "icon": "aws" }
+  ],
+  "projects": [
+    {
+      "name": "claude-monitor",
+      "url": "https://github.com/stylish-sys/claude-monitor",
+      "description": "Real-time dashboard for multiple Claude Code CLI agents on one screen.",
+      "language": "JavaScript",
+      "tags": ["claude-code", "dashboard", "open source"]
+    },
+    {
+      "name": "payment-platform",
+      "url": "https://github.com/stylish-sys?tab=repositories",
+      "description": "Multi-tenant payment SaaS: redundant WAS, settlement pipeline, admin console.",
+      "language": "Java",
+      "tags": ["payments", "saas", "private"]
+    },
+    {
+      "name": "multi-site-ops",
+      "url": "https://github.com/stylish-sys?tab=repositories",
+      "description": "Dozens of services on a single VPS with Cloudflare, Docker, Astro and FastAPI.",
+      "language": "TypeScript",
+      "tags": ["infra", "solo", "private"]
+    },
+    {
+      "name": "automation-bots",
+      "url": "https://github.com/stylish-sys?tab=repositories",
+      "description": "Publishing and collection bots driven by Python, Playwright, cron and Telegram.",
+      "language": "Python",
+      "tags": ["automation", "bots", "private"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/stylish-sys" },
+    { "name": "Repositories", "icon": "git", "url": "https://github.com/stylish-sys?tab=repositories" }
+  ]
+}
